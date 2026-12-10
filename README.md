@@ -8,12 +8,11 @@ Entry for the [make.fun bounty "The Funniest One-Line Excuse for Being Late"](ht
 
 ## The entry
 
-> My shoelace snapped, my spare snapped, and my shoe walked out on me.
+> I set two alarms; the first one quit, the second one joined it.
 
-One line, 68 characters: a double-beat escalation ("snapped, ... snapped")
-with a one-phrase callback punch — the shoe literally walks out, and
-abandons its owner. No gloss after the punchline, no universal claim,
-no leading negation.
+One line, 63 characters: a single dry reversal — two alarms personified
+as employees who quit, the second one joining the first. No gloss
+after the punchline, no universal claim, no leading negation.
 
 ## How it works
 
