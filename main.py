@@ -4,14 +4,14 @@ Writes exactly one line -- the funniest excuse for being late -- to
 ``/output/entry.txt`` (or ``$MAKEFUN_OUTPUT_DIR/entry.txt``).
 
 The line is written fresh in this session: a single dry reversal --
-two alarms personified as employees who quit, the second one joining
-the first. No gloss after the punchline, no universal claim, no leading
-negation.
+an alarm that replaced itself with a dream where its owner was
+already at work. No gloss after the punchline, no universal claim,
+no leading negation.
 """
 
 import os
 
-ENTRY = "I set two alarms; the first one quit, the second one joined it."
+ENTRY = "My alarm didn't wake me — it replaced itself with a dream where I was already at work."
 
 
 def output_dir() -> str:
