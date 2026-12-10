@@ -3,15 +3,15 @@
 Writes exactly one line -- the funniest excuse for being late -- to
 ``/output/entry.txt`` (or ``$MAKEFUN_OUTPUT_DIR/entry.txt``).
 
-The line is written fresh in this session: a double-beat escalation
-("snapped, ... snapped") with a one-phrase callback punch
-("walked out on me" -- the shoe literally walks out, and abandons me).
-No gloss after the punchline, no universal claim, no leading negation.
+The line is written fresh in this session: a single dry reversal --
+two alarms personified as employees who quit, the second one joining
+the first. No gloss after the punchline, no universal claim, no leading
+negation.
 """
 
 import os
 
-ENTRY = "My shoelace snapped, my spare snapped, and my shoe walked out on me."
+ENTRY = "I set two alarms; the first one quit, the second one joined it."
 
 
 def output_dir() -> str:
